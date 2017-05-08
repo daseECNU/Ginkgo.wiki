@@ -22,9 +22,9 @@ data="/home/Ginkgo/../sf-1-p4/"
 
 4.run gtest
 ```
-cd $GINKGO_HOME/sbin/claims-test/
+cd $GINKGO_HOME/install
+./test --ip 127.0.0.1 --port 10000
 
-./run-gtest.sh
 ```
 ### Second one is do everything by yourself.
 
