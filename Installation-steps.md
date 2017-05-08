@@ -38,7 +38,7 @@
      tar -xzvf thirdparty_xx.tar.gz    (xx is suffix)
  ```
     (3) run the shell  
-        Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
+        Attention: Install process will ask you to write claims_home. (GINKGO_HOME means the absolute path of Ginkgo folder)
  ```
     cd thirdparty
   
@@ -50,16 +50,16 @@
  ```
      git init
 
-     git clone git@58.198.176.124:lizhif/Ginkgo.git
+     git clone https://github.com/daseECNU/Ginkgo.git
      git checkout master 
 
  ```
-    Maybe you need to add claims_home in ~/.bashrc file. if you forget enter claims_home in (3) step.
-    [click here to see recommanded config and bashrc](http://58.198.176.124/lizhif/Ginkgo/wikis/Configure)
+    Maybe you need to add GINKGO_HOME in ~/.bashrc file. if you forget enter GINKGO_HOME in (3) step.
+    [click here to see recommanded config and bashrc](https://github.com/daseECNU/Ginkgo/wiki/Configure)
  ``` 
     vi ~/.bashrc
 
-    add "export GINKGO_HOME=/usr/claims/Desktop/git/Ginkgo"
+    add "export GINKGO_HOME=absolute path of Ginkgo folder"
        
     source ~/.bashrc
  ```
@@ -79,16 +79,16 @@
  ```
 4. Configure
 
-    Default configure file at /Ginkgo/conf/config, **please set the path for data and catalog! and do not forget change ip。** please see [[Configure]].
+    Default configure file at $GINKGO_HOME/conf/config, **please set the path for data and catalog! and do not forget change ip。** please see [[Configure]].
     
      **In standalone mode**
     you just need set data directory.
     
-         eg. data="/home/Ginkgo/Desktop/data/"  
+         eg. data="/.../data/"  
 
     **Do not forget the slash at the end of it.** 
      
-         data="/home/Ginkgo/Desktop/data" is wrong example
+         data="/.../data" is wrong example
                                       
 5. Run and Test
  ```   
@@ -121,6 +121,6 @@
 
     (1) Error: JAVA_HOME is not set.
 
-        1).change /Hadoop/conf/hadoop-env.sh
+        1).change $HADOOP_HOME/conf/hadoop-env.sh
 
         2).add export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(the path in your machine)
