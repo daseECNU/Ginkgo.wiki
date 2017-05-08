@@ -7,6 +7,7 @@
         clang >= 3.2
         CMAKE >= 2.8.11
         support c++11
+        connect to internet is required
 
    (2) Operating System Requirement
           
