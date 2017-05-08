@@ -38,7 +38,7 @@
      tar -xzvf thirdparty_xx.tar.gz    (xx is suffix)
  ```
     (3) run the shell  
-        Attention: Install process will ask you to write claims_home. (GINKGO_HOME means the absolute path of Ginkgo folder)
+        Attention: Install process will ask you to write GINKGO_HOME. (GINKGO_HOME means the absolute path of Ginkgo folder)
  ```
     cd thirdparty
   
