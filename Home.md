@@ -4,13 +4,13 @@ Ginkgo is an open source system for concurrent data ingestion & data analysis ru
 
 ### 1. Main Page
 
- [http://dase.ecnu.edu.cn/claims/index.html](http://dase.ecnu.edu.cn/claims/index.html)
+ [https://github.com/daseECNU/Ginkgo](https://github.com/daseECNU/Ginkgo)
 
 ### 2. Roadmap
 
-* Planned for late 2016 
+* Planned for late 2017
 
-    * add data injection
+    * add data ingestion
 
     * add query optimization
 
