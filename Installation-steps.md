@@ -101,9 +101,9 @@
   if you want to run test, please run (**Under the premise of loaded data successfully**)
 
  ```
-    cd $GINKGO_HOME/sbin/claims-test
+    cd $GINKGO_HOME/install
     
-    ./run-gtest.sh
+    ./test --ip 127.0.0.1 --port 10000
  ```
     Note: ./ginkgo -h can give you help, ./client ip port
 
