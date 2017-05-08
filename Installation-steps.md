@@ -1,13 +1,13 @@
 # Installation steps
 0. Requirement
 
-   (1) Compiler Requirement
+   (1) Compiler Requirement(connect to internet is required)
 
         GCC >= 4.8 and GCC<=4.9
         clang >= 3.2
         CMAKE >= 2.8.11
         support c++11
-        connect to internet is required
+        
 
    (2) Operating System Requirement
           
