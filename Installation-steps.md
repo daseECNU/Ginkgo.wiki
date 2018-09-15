@@ -15,7 +15,7 @@
 
 1. Install third party library packages
 
-    (1)  [Download](https://pan.baidu.com/s/1gfbxwFh) third party library packages and put it in your home folder;
+    (1)  [Download](https://pan.baidu.com/s/1YQw3WeuYxbwD6yS8p43COQ) third party library packages and put it in your home folder;
     
    
     The thirdparty library packages include following: 
