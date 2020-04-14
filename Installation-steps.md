@@ -95,7 +95,7 @@
  ```   
     cd /.../Ginkgo/install
     
-    ./ginkgo -c ../conf/config
+    ./ginkgoserver -c ../conf/config
     
     ./client 127.0.0.1 10000
  ``` 
